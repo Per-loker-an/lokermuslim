@@ -1,4 +1,4 @@
-name: Publish lokerprogrammer.com to cPanel
+name: Publish lokermuslim.com to cPanel
 
 on:
   push:
@@ -19,7 +19,7 @@ jobs:
       - name: Install PHP and Composer
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2'
+          php-version: '8.3'
           tools: 'composer'
 
       - name: Install PHP dependencies
