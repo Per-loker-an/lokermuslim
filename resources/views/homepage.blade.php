@@ -495,7 +495,7 @@
     <nav class="navbar navbar-expand-lg navbar-light sticky-top">
         <div class="container">
             <a class="navbar-brand" href="{{ url('/') }}">
-                <img alt="{{ config('app.name') }} Logo" class="navbar-logo" src="{{ asset('images/g36.svg') }}">
+                <img alt="{{ config('app.name') }} Logo" class="navbar-logo" src="{{ asset('images/g36.png') }}">
             </a>
             <button class="navbar-toggler" type="button" data-bs-target="#navbarNav" data-bs-toggle="collapse">
                 <span class="navbar-toggler-icon"></span>
