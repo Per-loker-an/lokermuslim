@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta content="width=device-width,initial-scale=1" name="viewport">
     <meta content="{{ csrf_token() }}" name="csrf-token">
+    <link rel="icon" href="{{ asset('images/g36.png') }}">
     <title>Company Dashboard - {{ config('app.name') }}</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.0/cdn.js" defer></script>
@@ -12,98 +13,98 @@
         .gradient-bg {
             background: linear-gradient(135deg, #fff 0, #f8f9fa 50%, #f60 100%);
         }
-        
+
         .card-shadow {
             box-shadow: 0 10px 25px -5px rgba(255, 102, 0, .1), 0 4px 6px -2px rgba(0, 0, 0, .05);
         }
-        
+
         .animate-fade-in {
             animation: fadeIn .5s ease-in-out;
         }
-        
+
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(20px); }
             to { opacity: 1; transform: translateY(0); }
         }
-        
+
         body {
             background-color: #fff;
             color: #1a1a1a;
         }
-        
+
         .bg-custom-card {
             background-color: #fff;
             border: 1px solid #e5e7eb;
         }
-        
+
         .text-custom-muted {
             color: #6b7280;
         }
-        
+
         .text-custom-secondary {
             color: #9ca3af;
         }
-        
+
         .border-custom {
             border-color: #e5e7eb;
         }
-        
+
         .hover-custom:hover {
             background-color: #f9fafb;
         }
-        
+
         .focus-custom:focus {
             border-color: #f60;
             box-shadow: 0 0 0 .2rem rgba(255, 102, 0, .25);
         }
-        
+
         .btn-orange {
             background: linear-gradient(135deg, #f60 0, #ff8533 100%);
             border: none;
             color: #fff;
         }
-        
+
         .btn-orange:hover {
             background: linear-gradient(135deg, #e55a00 0, #f60 100%);
             color: #fff;
         }
-        
+
         .bg-gray-900 {
             background-color: #fff !important;
         }
-        
+
         .bg-gray-800 {
             background-color: #f8f9fa !important;
         }
-        
+
         .bg-gray-700 {
             background-color: #e5e7eb !important;
         }
-        
+
         .text-white {
             color: #1a1a1a !important;
         }
-        
+
         .divide-gray-700 > * + * {
             border-color: #e5e7eb !important;
         }
-        
+
         .navbar .text-white {
             color: #fff !important;
         }
-        
+
         .navbar h1 {
             color: #fff !important;
         }
-        
+
         .navbar span {
             color: #fff !important;
         }
-        
+
         .navbar button {
             color: #fff !important;
         }
-        
+
         .modal-content {
             background-color: #fff;
             border: 1px solid #e5e7eb;
@@ -409,7 +410,7 @@
                                 <label class="text-black font-medium text-sm block mb-2">Job Title *</label>
                                 <input class="text-black border border-custom bg-white focus-custom px-3 py-2 rounded-md w-full" x-model="jobForm.title" required>
                             </div>
-                            
+
                             <div>
                                 <label class="text-black font-medium text-sm block mb-2">
                                     Category *
@@ -444,7 +445,7 @@
                                     <option value="freelance">Freelance</option>
                                 </select>
                             </div>
-                            
+
                             <div>
                                 <label class="text-black font-medium text-sm block mb-2">Location *</label>
                                 <input class="text-black border border-custom bg-white focus-custom px-3 py-2 rounded-md w-full" x-model="jobForm.location" required>
@@ -471,7 +472,7 @@
                                 <label class="text-black font-medium text-sm block mb-2">WhatsApp Contact *</label>
                                 <input class="text-black border border-custom bg-white focus-custom px-3 py-2 rounded-md w-full" x-model="jobForm.contact_whatsapp" required placeholder="e.g., +62812345678">
                             </div>
-                            
+
                             <div>
                                 <label class="text-black font-medium text-sm block mb-2">Email Contact *</label>
                                 <input class="text-black border border-custom bg-white focus-custom px-3 py-2 rounded-md w-full" x-model="jobForm.contact_email" required type="email">
@@ -522,7 +523,7 @@
                 filteredJobs: [],
                 categories: [],
                 categoryStats: [],
-                
+
                 // UI State
                 showCreateModal: false,
                 editingJob: null,
@@ -531,11 +532,11 @@
                 isLoadingCategories: false,
                 message: '',
                 messageType: 'success',
-                
+
                 // Filters
                 filterByCategory: '',
                 filterByStatus: '',
-                
+
                 // Form
                 jobForm: {
                     title: '',
@@ -596,7 +597,7 @@
                 // Categories Management
                 async loadCategories() {
                     this.isLoadingCategories = true;
-                    
+
                     try {
                         const response = await fetch('/api/v1/categories', {
                             headers: {
@@ -612,7 +613,7 @@
                         const categoriesData = await response.json();
                         this.categories = categoriesData;
                         this.calculateCategoryStats();
-                        
+
                         console.log('Categories loaded:', this.categories);
 
                     } catch (error) {
@@ -638,7 +639,7 @@
 
                 calculateCategoryStats() {
                     const stats = {};
-                    
+
                     // Initialize stats for all categories
                     this.categories.forEach(category => {
                         stats[category.id] = {
@@ -673,7 +674,7 @@
                 // Jobs Management
                 async loadJobs() {
                     this.isLoadingJobs = true;
-                    
+
                     try {
                         const token = localStorage.getItem('auth_token');
                         if (!token) {
@@ -738,7 +739,7 @@
                 // Job CRUD Operations
                 async submitJob() {
                     this.isSubmitting = true;
-                    
+
                     try {
                         const token = localStorage.getItem('auth_token');
                         if (!token) {
@@ -764,7 +765,7 @@
 
                         if (response.ok) {
                             this.showMessage(
-                                responseData.message || (this.editingJob ? 'Job updated successfully' : 'Job posted successfully'), 
+                                responseData.message || (this.editingJob ? 'Job updated successfully' : 'Job posted successfully'),
                                 'success'
                             );
                             this.closeModal();
