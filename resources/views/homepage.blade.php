@@ -11,9 +11,9 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <style>
         :root {
-            --primary-gradient: linear-gradient(135deg, #ffffff 0%, #ff6600 100%);
-            --secondary-gradient: linear-gradient(135deg, #ff6600 0%, #ff8533 100%);
-            --accent-gradient: linear-gradient(135deg, #ff6600 0%, #ff9933 100%);
+            --primary-gradient: linear-gradient(135deg, #36a2d0 0%, #207a95 100%);
+            --secondary-gradient: linear-gradient(135deg, #68d54f 0%, #4abb2a 100%);
+            --accent-gradient: linear-gradient(135deg, #76a8c0 0%, #0c7cac 100%);
             --dark-gradient: linear-gradient(135deg, #1A1A1A 0%, #2A2A2A 100%);
             --light-bg: #ffffff;
             --light-secondary: #f8f9fa;
@@ -46,7 +46,7 @@
         .navbar {
             backdrop-filter: blur(10px);
             background: rgba(255, 255, 255, .95) !important;
-            box-shadow: 0 8px 32px rgba(255, 102, 0, .1);
+            box-shadow: 0 8px 32px rgba(54, 162, 208, .1);
             border-bottom: 1px solid var(--border-color);
         }
 
@@ -56,11 +56,11 @@
         }
 
         .navbar-light .navbar-nav .nav-link:hover {
-            color: #f60;
+            color: #36a2d0;
         }
 
         .hero-section {
-            background: linear-gradient(135deg, #fff 0, #f8f9fa 50%, rgba(255, 102, 0, .05) 100%);
+            background: linear-gradient(135deg, #fff 0, #f8f9fa 50%, rgba(54, 162, 208, .05) 100%);
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -93,7 +93,7 @@
         .search-box {
             background: white;
             border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(255, 102, 0, 0.1);
+            box-shadow: 0 20px 60px rgba(54, 162, 208, 0.1);
             padding: 2rem;
             backdrop-filter: blur(20px);
         }
@@ -122,12 +122,12 @@
 
         .search-input-group .form-control:focus,
         .search-input-group .form-select:focus {
-            border-color: #ff6600;
-            box-shadow: 0 0 0 0.2rem rgba(255, 102, 0, 0.1);
+            border-color: #36a2d0;
+            box-shadow: 0 0 0 0.2rem rgba(54, 162, 208, 0.1);
         }
 
         .search-btn {
-            background: linear-gradient(45deg, #ff6600, #ff8533);
+            background: linear-gradient(45deg, #36a2d0, #207a95);
             border: none;
             border-radius: 12px;
             height: 50px;
@@ -138,8 +138,8 @@
 
         .search-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(255, 102, 0, 0.3);
-            background: linear-gradient(45deg, #e55a00, #ff6600);
+            box-shadow: 0 10px 30px rgba(54, 162, 208, 0.3);
+            background: linear-gradient(45deg, #207a95, #0c7cac);
         }
 
         /* Sort and Filter Controls */
@@ -159,7 +159,7 @@
         .filter-badge {
             display: inline-flex;
             align-items: center;
-            background: linear-gradient(45deg, #ff6600, #ff8533);
+            background: linear-gradient(45deg, #36a2d0, #207a95);
             color: white;
             padding: 0.5rem 1rem;
             border-radius: 25px;
@@ -205,7 +205,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(45deg, #ff6600, #ff8533);
+            background: linear-gradient(45deg, #36a2d0, #207a95);
             opacity: 0;
             transition: opacity 0.3s ease;
             z-index: 1;
@@ -218,8 +218,8 @@
 
         .category-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 20px 40px rgba(255, 102, 0, 0.15);
-            border-color: #ff6600;
+            box-shadow: 0 20px 40px rgba(54, 162, 208, 0.15);
+            border-color: #36a2d0;
         }
 
         .category-card:hover::before {
@@ -227,14 +227,14 @@
         }
 
         .category-card.active {
-            border-color: #ff6600;
-            background: linear-gradient(135deg, #fff5f0 0%, #ffe8d6 100%);
+            border-color: #36a2d0;
+            background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 100%);
             transform: translateY(-3px);
-            box-shadow: 0 15px 35px rgba(255, 102, 0, 0.2);
+            box-shadow: 0 15px 35px rgba(54, 162, 208, 0.2);
         }
 
         .category-card.active .category-icon {
-            background: linear-gradient(45deg, #ff6600, #ff8533);
+            background: linear-gradient(45deg, #36a2d0, #207a95);
             color: white;
         }
 
@@ -282,7 +282,7 @@
             left: 0;
             width: 4px;
             height: 100%;
-            background: linear-gradient(135deg, #ff6600, #ff8533);
+            background: linear-gradient(135deg, #36a2d0, #207a95);
             transform: scaleY(0);
             transition: transform 0.3s ease;
         }
@@ -290,7 +290,7 @@
         .job-card:hover {
             transform: translateY(-3px);
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
-            border-color: rgba(255, 102, 0, 0.3);
+            border-color: rgba(54, 162, 208, 0.3);
         }
 
         .job-card:hover::before {
@@ -301,7 +301,7 @@
             width: 48px;
             height: 48px;
             border-radius: 12px;
-            background: linear-gradient(45deg, #ff6600, #ff8533);
+            background: linear-gradient(45deg, #36a2d0, #207a95);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -325,7 +325,7 @@
 
         .job-meta-item i {
             margin-right: 0.5rem;
-            color: #ff6600;
+            color: #36a2d0;
         }
 
         .skill-tag {
@@ -341,7 +341,7 @@
         }
 
         .apply-btn {
-            background: linear-gradient(45deg, #ff6600, #ff8533);
+            background: linear-gradient(45deg, #36a2d0, #207a95);
             color: white;
             border: none;
             padding: 0.75rem 1.5rem;
@@ -353,7 +353,7 @@
 
         .apply-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(255, 102, 0, 0.3);
+            box-shadow: 0 10px 25px rgba(54, 162, 208, 0.3);
             color: white;
         }
 
@@ -475,7 +475,7 @@
         }
 
         .notification.success {
-            background: linear-gradient(135deg, #28a745, #20c997);
+            background: linear-gradient(135deg, #4abb2a, #68d54f);
             color: white;
         }
 
@@ -485,7 +485,7 @@
         }
 
         .notification.info {
-            background: linear-gradient(135deg, #17a2b8, #6f42c1);
+            background: linear-gradient(135deg, #36a2d0, #207a95);
             color: white;
         }
     </style>
@@ -529,7 +529,7 @@
                     <h1 class="hero-title">
                         Find Your Dream<br>
                         <span
-                            style="background:linear-gradient(45deg,#f60,#f93);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Programming
+                            style="background:linear-gradient(45deg,#36a2d0,#207a95);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Programming
                             Job</span>
                     </h1>
                     <p class="hero-subtitle">
@@ -621,7 +621,7 @@
                 <div class="mb-4 col-6 col-md-3">
                     <div class="fade-in stat-card text-center">
                         <div class="stat-icon mb-3">
-                            <i class="fas fa-briefcase" style="font-size: 2rem; color: #ff6600;"></i>
+                            <i class="fas fa-briefcase" style="font-size: 2rem; color: #36a2d0;"></i>
                         </div>
                         <div class="stat-number h2 fw-bold" data-count="156" style="color: #1a1a1a;">0</div>
                         <div class="stat-label text-muted">Active Jobs</div>
@@ -630,7 +630,7 @@
                 <div class="mb-4 col-6 col-md-3">
                     <div class="fade-in stat-card text-center" style="animation-delay:.1s">
                         <div class="stat-icon mb-3">
-                            <i class="fas fa-building" style="font-size: 2rem; color: #ff6600;"></i>
+                            <i class="fas fa-building" style="font-size: 2rem; color: #36a2d0;"></i>
                         </div>
                         <div class="stat-number h2 fw-bold" data-count="89" style="color: #1a1a1a;">0</div>
                         <div class="stat-label text-muted">Companies</div>
@@ -639,7 +639,7 @@
                 <div class="mb-4 col-6 col-md-3">
                     <div class="fade-in stat-card text-center" style="animation-delay:.2s">
                         <div class="stat-icon mb-3">
-                            <i class="fas fa-users" style="font-size: 2rem; color: #ff6600;"></i>
+                            <i class="fas fa-users" style="font-size: 2rem; color: #36a2d0;"></i>
                         </div>
                         <div class="stat-number h2 fw-bold" data-count="1240" style="color: #1a1a1a;">0</div>
                         <div class="stat-label text-muted">Developers Hired</div>
@@ -648,7 +648,7 @@
                 <div class="mb-4 col-6 col-md-3">
                     <div class="fade-in stat-card text-center" style="animation-delay:.3s">
                         <div class="stat-icon mb-3">
-                            <i class="fas fa-star" style="font-size: 2rem; color: #ff6600;"></i>
+                            <i class="fas fa-star" style="font-size: 2rem; color: #36a2d0;"></i>
                         </div>
                         <div class="stat-number h2 fw-bold" data-count="94" style="color: #1a1a1a;">0</div>
                         <div class="stat-label text-muted">Success Rate (%)</div>
@@ -717,7 +717,7 @@
                     <div class="col-md-4">
                         <div class="text-md-end">
                             <span class="badge bg-primary" id="jobCount"
-                                style="font-size: 1rem; background: linear-gradient(45deg, #ff6600, #ff8533) !important;">
+                                style="font-size: 1rem; background: linear-gradient(45deg, #36a2d0, #207a95) !important;">
                                 <i class="fas fa-briefcase me-1"></i>
                                 <span id="jobCountNumber">Loading...</span>
                             </span>
@@ -728,7 +728,7 @@
 
             <!-- Loading Spinner -->
             <div class="loading-spinner" id="loadingSpinner">
-                <div class="spinner-border text-primary" role="status" style="color: #ff6600 !important;">
+                <div class="spinner-border text-primary" role="status" style="color: #36a2d0 !important;">
                     <span class="visually-hidden">Loading...</span>
                 </div>
                 <p class="text-muted mt-3">Loading job opportunities...</p>
@@ -787,7 +787,7 @@
                             karir impian mereka melalui platform kami</p>
                         <div class="d-flex flex-wrap gap-3 justify-content-lg-start">
                             <a class="btn btn-lg px-4 py-3" href="{{ route('register') }}" id="createProfileBtn"
-                                style="background: linear-gradient(45deg, #ff6600, #ff8533); color: white; border: none; border-radius: 25px;">
+                                style="background: linear-gradient(45deg, #36a2d0, #207a95); color: white; border: none; border-radius: 25px;">
                                 <i class="fas me-2 fa-user-plus"></i>Create Developer Profile
                             </a>
                             <a class="btn btn-lg btn-outline-primary px-4 py-3" href="#jobs"
@@ -804,7 +804,7 @@
                             Indonesia dan temukan kandidat yang tepat untuk tim Anda</p>
                         <div class="d-flex justify-content-lg-start">
                             <a class="btn btn-lg px-4 py-3" href="{{ route('register') }}" id="postJobBtn"
-                                style="background: linear-gradient(45deg, #ff6600, #ff8533); color: white; border: none; border-radius: 25px;">
+                                style="background: linear-gradient(45deg, #36a2d0, #207a95); color: white; border: none; border-radius: 25px;">
                                 <i class="fas me-2 fa-plus"></i>Post a Job
                             </a>
                         </div>
@@ -1606,7 +1606,7 @@
                 document.getElementById("jobDetailTitle").textContent = "Authentication Required";
                 document.getElementById("jobDetailContent").innerHTML = `
                     <div class="text-center py-4">
-                        <i class="fas fa-lock fa-4x mb-4" style="color: #ff6600;"></i>
+                        <i class="fas fa-lock fa-4x mb-4" style="color: #36a2d0;"></i>
                         <h4>Log in to view job details</h4>
                         <p class="text-muted">You must be logged in to view job details and apply for positions.</p>
                         <div class="d-flex justify-content-center gap-3 mt-4">
@@ -1624,7 +1624,7 @@
                 document.getElementById("jobDetailTitle").textContent = "Complete Your Profile";
                 document.getElementById("jobDetailContent").innerHTML = `
                     <div class="text-center py-4">
-                        <i class="fas fa-map-marker-alt fa-4x mb-4" style="color: #ff6600;"></i>
+                        <i class="fas fa-map-marker-alt fa-4x mb-4" style="color: #36a2d0;"></i>
                         <h4>Address Information Required</h4>
                         <p class="text-muted mb-4">
                             To view job details and apply for positions, you need to complete your address information.
@@ -1680,25 +1680,25 @@
                                 <h6 class="fw-bold mb-3" style="color: #1A1A1A;">Job Information</h6>
 
                                 <div class="mb-3">
-                                    <div class="d-flex align-items-center mb-2">
-                                        <i class="fas fa-map-marker-alt me-2" style="color: #ff6600;"></i>
-                                        <strong style="color: #1A1A1A;">Location</strong>
-                                    </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-map-marker-alt me-2" style="color: #36a2d0;"></i>
+                                <strong style="color: #1A1A1A;">Location</strong>
+                            </div>
                                     <p class="mb-0 ms-4 text-muted">${job.location || 'Not specified'}</p>
                                 </div>
 
                                 <div class="mb-3">
-                                    <div class="d-flex align-items-center mb-2">
-                                        <i class="fas fa-briefcase me-2" style="color: #ff6600;"></i>
-                                        <strong style="color: #1A1A1A;">Job Type</strong>
-                                    </div>
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-briefcase me-2" style="color: #36a2d0;"></i>
+                                    <strong style="color: #1A1A1A;">Job Type</strong>
+                                </div>
                                     <p class="mb-0 ms-4 text-muted">${this.formatJobType(job.job_type)}</p>
                                 </div>
 
                                 ${job.salary_range ? `
                                             <div class="mb-3">
                                                 <div class="d-flex align-items-center mb-2">
-                                                    <i class="fas fa-dollar-sign me-2" style="color: #ff6600;"></i>
+                                                    <i class="fas fa-dollar-sign me-2" style="color: #36a2d0;"></i>
                                                     <strong style="color: #1A1A1A;">Salary</strong>
                                                 </div>
                                                 <p class="mb-0 ms-4 text-success fw-semibold">${job.salary_range}</p>
@@ -1708,7 +1708,7 @@
                                 ${job.category ? `
                                             <div class="mb-3">
                                                 <div class="d-flex align-items-center mb-2">
-                                                    <i class="fas fa-tag me-2" style="color: #ff6600;"></i>
+                                                    <i class="fas fa-tag me-2" style="color: #36a2d0;"></i>
                                                     <strong style="color: #1A1A1A;">Category</strong>
                                                 </div>
                                                 <p class="mb-0 ms-4 text-muted">${job.category.name}</p>
@@ -1720,8 +1720,8 @@
                                                 <h6 class="fw-bold mb-3" style="color: #1A1A1A;">Contact Information</h6>
                                                 ${job.contact_email ? `
                                             <div class="mb-2">
-                                                <i class="fas fa-envelope me-2" style="color: #ff6600;"></i>
-                                                <a href="mailto:${job.contact_email}" style="color: #ff6600;">${job.contact_email}</a>
+                                                <i class="fas fa-envelope me-2" style="color: #36a2d0;"></i>
+                                                <a href="mailto:${job.contact_email}" style="color: #36a2d0;">${job.contact_email}</a>
                                             </div>
                                         ` : ''}
                                                 ${job.contact_whatsapp ? `
@@ -1735,9 +1735,9 @@
                                         ` : ''}
                                             </div>
                                         ` : `
-                                            <div class="alert alert-info" style="background-color: rgba(255, 102, 0, 0.1); border-color: rgba(255, 102, 0, 0.2); color: #ff6600;">
+                                            <div class="alert alert-info" style="background-color: rgba(54, 162, 208, 0.1); border-color: rgba(54, 162, 208, 0.2); color: #36a2d0;">
                                                 <i class="fas fa-info-circle me-2"></i>
-                                                <a href="/login" class="alert-link" style="color: #ff6600;">Login</a> to view contact information
+                                                <a href="/login" class="alert-link" style="color: #36a2d0;">Login</a> to view contact information
                                             </div>
                                         `}
                             </div>
@@ -1868,9 +1868,9 @@
                 const icon = button.querySelector("i");
 
                 if (button.classList.contains("bookmarked")) {
-                    icon.style.color = "#ff6600";
-                    button.style.borderColor = "#ff6600";
-                    button.style.background = "rgba(255, 102, 0, 0.1)";
+                    icon.style.color = "#36a2d0";
+                    button.style.borderColor = "#36a2d0";
+                    button.style.background = "rgba(54, 162, 208, 0.1)";
                     this.showNotification("Job saved successfully!", "success");
                 } else {
                     icon.style.color = "";
@@ -2189,9 +2189,9 @@
 
                 notification.innerHTML = `
                     <div class="d-flex align-items-center">
-                        <i class="fas ${icons[type]} me-2"></i>
-                        <span>${message}</span>
-                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        <i class="fas ${icons[type]} me-2" style="color: white;"></i>
+                        <span style="color: white;">${message}</span>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert"></button>
                     </div>
                 `;
 
@@ -2216,7 +2216,7 @@
                                 ${this.userProfile.avatar ?
                                     `<img src="${this.userProfile.avatar}" class="rounded-circle me-2" width="32" height="32" alt="Profile">` :
                                     `<div class="bg-primary rounded-circle me-2 d-flex align-items-center justify-content-center"
-                                                  style="width: 32px; height: 32px; color: white; font-size: 14px; background: linear-gradient(135deg, #ff6600, #ff8533) !important;">
+                                                  style="width: 32px; height: 32px; color: white; font-size: 14px; background: linear-gradient(135deg, #36a2d0, #207a95) !important;">
                                                  ${this.userProfile.name?.charAt(0) || "U"}
                                              </div>`
                                 }
@@ -2243,7 +2243,7 @@
                         </li>
                         <li class="nav-item">
                             <a class="btn btn-primary px-4 py-2" href="/register"
-                               style="border-radius: 12px; background: linear-gradient(45deg, #ff6600, #ff8533); border: none;">
+                               style="border-radius: 12px; background: linear-gradient(45deg, #36a2d0, #207a95); border: none;">
                                 Sign Up
                             </a>
                         </li>
